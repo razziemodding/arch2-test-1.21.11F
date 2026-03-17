@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "arch2",
+  "version": "${version}",
+  "name": "Architect Experiment 2 Testing",
+  "description": "testing for architect experiment",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/arch2/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.java.razzie.Arch2DataGenerator"
+    ],
+    "client": [
+      "com.java.razzie.Arch2Client"
+    ],
+    "main": [
+      "com.java.razzie.Arch2"
+    ]
+  },
+  "mixins": [
+    "arch2.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
